@@ -1,8 +1,8 @@
 # 新模型与新工具日报 · 2026-12-22
 
-生成时间：2026-12-22 14:44（北京时间） · 最近成功采集：12-22 14:44
+生成时间：2026-12-22 15:35（北京时间） · 最近成功采集：12-22 15:35
 
-过去 24 小时发现或开始升温 **185** 条，展示 60 条。付费 API 调用：**0**。
+过去 24 小时发现或开始升温 **182** 条，展示 60 条。付费 API 调用：**0**。
 
 首次运行会补录近 48 小时的公开发布与近两周达到观察门槛的项目；首次发现时间不等于发布时间。
 
@@ -13,33 +13,33 @@
 | 名称 / 原始链接 | 项目简介 / 主要用途 | 发布时间 | 首次发现 | 为什么值得看 | 规则分 |
 |---|---|---|---|---|---|
 | [Muse Glimmer 1.5 GSQ RCO](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-22 05:54 | 12-22 14:44 | 进入 HF 热门榜 \#51 | 50 |
-| [Minimax H3 SingularityV3 x 10ErosMax Ref2VA](https://huggingface.co/OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA) | OliviaRossi 发布的模型仓库；作者暂未标注具体任务类型。 | 12-20 06:22 | 12-22 07:01 | 进入 HF 热门榜 \#99；进入 HF 热门榜 \#87 | 50 |
-| [ID4.6 Upscale](https://huggingface.co/Mayradai/ID4.6_Upscale_lora) | 图像转换模型，以已有图片为输入生成或修改图片。 | 12-20 02:53 | 12-22 07:01 | 进入 HF 热门榜 \#94；进入 HF 热门榜 \#91 | 50 |
+| [Minimax H3 SingularityV3 x 10ErosMax Ref2VA](https://huggingface.co/OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA) | OliviaRossi 发布的模型仓库；作者暂未标注具体任务类型。 | 12-20 06:22 | 12-22 07:01 | 进入 HF 热门榜 \#99；进入 HF 热门榜 \#87；进入 HF 热门榜 \#86 | 50 |
+| [ID4.6 Upscale](https://huggingface.co/Mayradai/ID4.6_Upscale_lora) | 图像转换模型，以已有图片为输入生成或修改图片。 | 12-20 02:53 | 12-22 07:01 | 进入 HF 热门榜 \#94；进入 HF 热门榜 \#91；进入 HF 热门榜 \#90 | 50 |
 | [Muse Glimmer 1.5 CHiPS Abliterated](https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF) | 文本生成模型，用于生成文字、续写或对话。 | 12-20 01:27 | 12-21 23:23 | 进入 HF 热门榜 \#99；进入 HF 热门榜 \#90；进入 HF 热门榜 \#82 | 50 |
 | [Muse Glimmer 1.5 Uncensored](https://huggingface.co/aimlapi/Muse-Glimmer-1.5-30B-Uncensored-GGUF) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-19 20:26 | 12-22 07:01 | 进入 HF 热门榜 \#91；进入 HF 热门榜 \#83 | 50 |
 | [NemoChonk Nano Strata](https://huggingface.co/strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-19 00:57 | 12-21 23:23 | 进入 HF 热门榜 \#85；进入 HF 热门榜 \#78；进入 HF 热门榜 \#76 | 50 |
 | [NemoChonk Nano](https://huggingface.co/AtomicChat/NemoChonk-Nano-95B-A7B-GGUF) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-18 00:58 | 12-22 07:01 | 进入 HF 热门榜 \#98；进入 HF 热门榜 \#97 | 50 |
 | [nibbling](https://huggingface.co/baselabs/nibbling) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-15 04:25 | 12-21 23:23 | 进入 HF 热门榜 \#98；进入 HF 热门榜 \#96 | 50 |
 | [DeepSeek V4.1 Flash 1214 DERISKED](https://huggingface.co/Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-15 02:14 | 12-21 23:23 | 进入 HF 热门榜 \#97 | 50 |
-| [edama petit 0.1](https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b) | 文本生成模型，用于生成文字、续写或对话。 | 12-14 19:58 | 12-22 07:01 | 进入 HF 热门榜 \#87；进入 HF 热门榜 \#77 | 50 |
-| [ActionMeshV2](https://huggingface.co/facebook/ActionMeshV2) | 模型仓库，作者标注的任务类型为 image-to-3d。 | 12-10 19:37 | 12-22 07:01 | 进入 HF 热门榜 \#70；进入 HF 热门榜 \#54 | 50 |
-| [sanoTTS](https://huggingface.co/ampixa/sanoTTS) | 语音合成模型，把文字转换为语音。 | 07-14 00:15 | 12-22 14:44 | 进入 HF 热门榜 \#99 | 50 |
+| [edama petit 0.1](https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b) | 文本生成模型，用于生成文字、续写或对话。 | 12-14 19:58 | 12-22 07:01 | 进入 HF 热门榜 \#87；进入 HF 热门榜 \#77；进入 HF 热门榜 \#75 | 50 |
+| [ActionMeshV2](https://huggingface.co/facebook/ActionMeshV2) | 模型仓库，作者标注的任务类型为 image-to-3d。 | 12-10 19:37 | 12-22 07:01 | 进入 HF 热门榜 \#70；进入 HF 热门榜 \#54；进入 HF 热门榜 \#53 | 50 |
+| [sanoTTS](https://huggingface.co/ampixa/sanoTTS) | 语音合成模型，把文字转换为语音。 | 07-14 00:15 | 12-22 14:44 | 进入 HF 热门榜 \#99；进入 HF 热门榜 \#98 | 50 |
 
 ## 新工具与版本更新
 
 | 名称 / 原始链接 | 项目简介 / 主要用途 | 发布时间 | 首次发现 | 为什么值得看 | 规则分 |
 |---|---|---|---|---|---|
-| [ggml-org/llama.cpp · b13598](https://github.com/ggml-org/llama.cpp/releases/tag/b13598) | LLM inference in C/C++ | 12-22 13:59 | 12-22 14:44 | 项目发布新版本（预发布）；另有 27 次版本更新已合并 | 65 |
+| [openai/codex · rust-v0.180.0-alpha.23](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23) | Coding agent that runs in your terminal | 12-22 15:21 | 12-22 15:35 | 项目发布新版本（预发布）；另有 6 次版本更新已合并 | 65 |
+| [ggml-org/llama.cpp · b13598](https://github.com/ggml-org/llama.cpp/releases/tag/b13598) | LLM inference in C/C++ | 12-22 13:59 | 12-22 14:44 | 项目发布新版本（预发布）；另有 24 次版本更新已合并 | 65 |
 | [anthropics/claude-code · v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and… | 12-22 13:55 | 12-22 14:44 | 项目发布新版本；另有 1 次版本更新已合并 | 65 |
-| [openai/codex · rust-v0.180.0-alpha.22](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22) | Coding agent that runs in your terminal | 12-22 13:12 | 12-22 14:44 | 项目发布新版本（预发布）；另有 6 次版本更新已合并 | 65 |
 | [langchain-ai/ai-teammate](https://github.com/langchain-ai/ai-teammate) | A LangSmith Managed Agent template for Slack. | 12-22 09:49 | 12-22 14:44 | langchain-ai 创建新仓库；★0 | 65 |
 | [langchain-ai/ai-safety](https://github.com/langchain-ai/ai-safety) | Code accompanying LangChain's AI safety research reports. | 12-22 09:29 | 12-22 14:44 | langchain-ai 创建新仓库；★0 | 65 |
-| [MiniMax-AI/Chip-First-Exam](https://github.com/MiniMax-AI/Chip-First-Exam) | README 摘录：Chip First Exam\*\* is an ongoing series of practitioner-built, EDA-verified benchmarks spanning the chip engineering workflow—from transistor-level analog circuits and dig… | 12-21 19:27 | 12-22 07:01 | MiniMax-AI 创建新仓库；★2；当前约 +6.2 星/天 | 65 |
+| [MiniMax-AI/Chip-First-Exam](https://github.com/MiniMax-AI/Chip-First-Exam) | README 摘录：Chip First Exam\*\* is an ongoing series of practitioner-built, EDA-verified benchmarks spanning the chip engineering workflow—from transistor-level analog circuits and dig… | 12-21 19:27 | 12-22 07:01 | MiniMax-AI 创建新仓库；★5；当前约 +6.2 星/天 | 65 |
 | [GenesysBrainLLD/brain\_core](https://github.com/GenesysBrainLLD/brain_core) | Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access control, traceable sources, and built-in data masking. | 12-22 00:34 | 12-22 07:01 | 新 AI 项目达到观察门槛；★50 | 45 |
 | [kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit](https://github.com/kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit) | Production Agent Skills for Faceless Video Automation &amp; Ai Music Suno Prompts Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:12 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
 | [adaezenoble202/deforum-zoom-prompts-cinematic-camera-prompts-kit](https://github.com/adaezenoble202/deforum-zoom-prompts-cinematic-camera-prompts-kit) | Production Agent Skills for Deforum Zoom Prompts &amp; Cinematic Camera Prompts Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:10 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
 | [wOh51/ip-adapter-face-swap-lip-sync-wav2lip-kit](https://github.com/wOh51/ip-adapter-face-swap-lip-sync-wav2lip-kit) | Production Agent Skills for Ip Adapter Face Swap &amp; Lip Sync Wav2Lip Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:07 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
-| [Limbo0x01/osm](https://github.com/Limbo0x01/osm) | The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model \(local or API\), flags proven from real output, learns from its wins. Pure Go, zero… | 12-21 19:06 | 12-22 07:01 | 新 AI 项目达到观察门槛；★62；当前约 +68.4 星/天 | 45 |
+| [Limbo0x01/osm](https://github.com/Limbo0x01/osm) | The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model \(local or API\), flags proven from real output, learns from its wins. Pure Go, zero… | 12-21 19:06 | 12-22 07:01 | 新 AI 项目达到观察门槛；★63；当前约 +68.4 星/天 | 45 |
 | [Mario1462/sdxl-lora-training-controlnet-pose-video-kit](https://github.com/Mario1462/sdxl-lora-training-controlnet-pose-video-kit) | Production Agent Skills for Sdxl Lora Training &amp; Controlnet Pose Video Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:06 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
 | [cobblefletcher85959/xtts-v2-tts-flux-image-generation-kit](https://github.com/cobblefletcher85959/xtts-v2-tts-flux-image-generation-kit) | Production Agent Skills for Xtts V2 Tts &amp; Flux Image Generation Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:05 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
 | [hypervisor93/wan-2-1-video-gen-hunyuan-video-workflow-kit](https://github.com/hypervisor93/wan-2-1-video-gen-hunyuan-video-workflow-kit) | Production Agent Skills for Wan 2 1 Video Gen &amp; Hunyuan Video Workflow Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:00 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
@@ -88,22 +88,22 @@
 | 名称 / 原始链接 | 项目简介 / 主要用途 | 发布时间 | 首次发现 | 为什么值得看 | 规则分 |
 |---|---|---|---|---|---|
 | [Muse Glimmer 1.5 GSQ RCO](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-22 05:54 | 12-22 14:44 | 进入 HF 热门榜 \#51 | 50 |
-| [Minimax H3 SingularityV3 x 10ErosMax Ref2VA](https://huggingface.co/OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA) | OliviaRossi 发布的模型仓库；作者暂未标注具体任务类型。 | 12-20 06:22 | 12-22 07:01 | 进入 HF 热门榜 \#99；进入 HF 热门榜 \#87 | 50 |
-| [ID4.6 Upscale](https://huggingface.co/Mayradai/ID4.6_Upscale_lora) | 图像转换模型，以已有图片为输入生成或修改图片。 | 12-20 02:53 | 12-22 07:01 | 进入 HF 热门榜 \#94；进入 HF 热门榜 \#91 | 50 |
+| [Minimax H3 SingularityV3 x 10ErosMax Ref2VA](https://huggingface.co/OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA) | OliviaRossi 发布的模型仓库；作者暂未标注具体任务类型。 | 12-20 06:22 | 12-22 07:01 | 进入 HF 热门榜 \#99；进入 HF 热门榜 \#87；进入 HF 热门榜 \#86 | 50 |
+| [ID4.6 Upscale](https://huggingface.co/Mayradai/ID4.6_Upscale_lora) | 图像转换模型，以已有图片为输入生成或修改图片。 | 12-20 02:53 | 12-22 07:01 | 进入 HF 热门榜 \#94；进入 HF 热门榜 \#91；进入 HF 热门榜 \#90 | 50 |
 | [Muse Glimmer 1.5 CHiPS Abliterated](https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF) | 文本生成模型，用于生成文字、续写或对话。 | 12-20 01:27 | 12-21 23:23 | 进入 HF 热门榜 \#99；进入 HF 热门榜 \#90；进入 HF 热门榜 \#82 | 50 |
 | [Muse Glimmer 1.5 Uncensored](https://huggingface.co/aimlapi/Muse-Glimmer-1.5-30B-Uncensored-GGUF) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-19 20:26 | 12-22 07:01 | 进入 HF 热门榜 \#91；进入 HF 热门榜 \#83 | 50 |
 | [NemoChonk Nano Strata](https://huggingface.co/strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-19 00:57 | 12-21 23:23 | 进入 HF 热门榜 \#85；进入 HF 热门榜 \#78；进入 HF 热门榜 \#76 | 50 |
 | [NemoChonk Nano](https://huggingface.co/AtomicChat/NemoChonk-Nano-95B-A7B-GGUF) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-18 00:58 | 12-22 07:01 | 进入 HF 热门榜 \#98；进入 HF 热门榜 \#97 | 50 |
 | [nibbling](https://huggingface.co/baselabs/nibbling) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-15 04:25 | 12-21 23:23 | 进入 HF 热门榜 \#98；进入 HF 热门榜 \#96 | 50 |
 | [DeepSeek V4.1 Flash 1214 DERISKED](https://huggingface.co/Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8) | 图文输入、文本输出模型，可根据图片和文字生成回答。 | 12-15 02:14 | 12-21 23:23 | 进入 HF 热门榜 \#97 | 50 |
-| [edama petit 0.1](https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b) | 文本生成模型，用于生成文字、续写或对话。 | 12-14 19:58 | 12-22 07:01 | 进入 HF 热门榜 \#87；进入 HF 热门榜 \#77 | 50 |
-| [ActionMeshV2](https://huggingface.co/facebook/ActionMeshV2) | 模型仓库，作者标注的任务类型为 image-to-3d。 | 12-10 19:37 | 12-22 07:01 | 进入 HF 热门榜 \#70；进入 HF 热门榜 \#54 | 50 |
-| [sanoTTS](https://huggingface.co/ampixa/sanoTTS) | 语音合成模型，把文字转换为语音。 | 07-14 00:15 | 12-22 14:44 | 进入 HF 热门榜 \#99 | 50 |
+| [edama petit 0.1](https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b) | 文本生成模型，用于生成文字、续写或对话。 | 12-14 19:58 | 12-22 07:01 | 进入 HF 热门榜 \#87；进入 HF 热门榜 \#77；进入 HF 热门榜 \#75 | 50 |
+| [ActionMeshV2](https://huggingface.co/facebook/ActionMeshV2) | 模型仓库，作者标注的任务类型为 image-to-3d。 | 12-10 19:37 | 12-22 07:01 | 进入 HF 热门榜 \#70；进入 HF 热门榜 \#54；进入 HF 热门榜 \#53 | 50 |
+| [sanoTTS](https://huggingface.co/ampixa/sanoTTS) | 语音合成模型，把文字转换为语音。 | 07-14 00:15 | 12-22 14:44 | 进入 HF 热门榜 \#99；进入 HF 热门榜 \#98 | 50 |
 | [GenesysBrainLLD/brain\_core](https://github.com/GenesysBrainLLD/brain_core) | Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access control, traceable sources, and built-in data masking. | 12-22 00:34 | 12-22 07:01 | 新 AI 项目达到观察门槛；★50 | 45 |
 | [kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit](https://github.com/kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit) | Production Agent Skills for Faceless Video Automation &amp; Ai Music Suno Prompts Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:12 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
 | [adaezenoble202/deforum-zoom-prompts-cinematic-camera-prompts-kit](https://github.com/adaezenoble202/deforum-zoom-prompts-cinematic-camera-prompts-kit) | Production Agent Skills for Deforum Zoom Prompts &amp; Cinematic Camera Prompts Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:10 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
 | [wOh51/ip-adapter-face-swap-lip-sync-wav2lip-kit](https://github.com/wOh51/ip-adapter-face-swap-lip-sync-wav2lip-kit) | Production Agent Skills for Ip Adapter Face Swap &amp; Lip Sync Wav2Lip Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:07 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
-| [Limbo0x01/osm](https://github.com/Limbo0x01/osm) | The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model \(local or API\), flags proven from real output, learns from its wins. Pure Go, zero… | 12-21 19:06 | 12-22 07:01 | 新 AI 项目达到观察门槛；★62；当前约 +68.4 星/天 | 45 |
+| [Limbo0x01/osm](https://github.com/Limbo0x01/osm) | The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model \(local or API\), flags proven from real output, learns from its wins. Pure Go, zero… | 12-21 19:06 | 12-22 07:01 | 新 AI 项目达到观察门槛；★63；当前约 +68.4 星/天 | 45 |
 | [Mario1462/sdxl-lora-training-controlnet-pose-video-kit](https://github.com/Mario1462/sdxl-lora-training-controlnet-pose-video-kit) | Production Agent Skills for Sdxl Lora Training &amp; Controlnet Pose Video Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:06 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
 | [cobblefletcher85959/xtts-v2-tts-flux-image-generation-kit](https://github.com/cobblefletcher85959/xtts-v2-tts-flux-image-generation-kit) | Production Agent Skills for Xtts V2 Tts &amp; Flux Image Generation Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:05 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
 | [hypervisor93/wan-2-1-video-gen-hunyuan-video-workflow-kit](https://github.com/hypervisor93/wan-2-1-video-gen-hunyuan-video-workflow-kit) | Production Agent Skills for Wan 2 1 Video Gen &amp; Hunyuan Video Workflow Agent Skills Kit \(Claude Code, Cursor, Codex, Windsurf\). | 12-21 19:00 | 12-21 23:23 | 新 AI 项目达到观察门槛；★337 | 45 |
@@ -138,45 +138,45 @@
 
 | 来源 | 状态 | 最近成功 | 检查 / 新增 |
 |---|---|---|---|
-| discover:topic:ai-agents | 正常 | 12-22 14:44 | 100 / 7 |
-| discover:topic:artificial-intelligence | 正常 | 12-22 14:44 | 8 / 0 |
-| discover:topic:llm | 正常 | 12-22 14:44 | 100 / 3 |
-| feed:Google AI | 正常 | 12-22 14:44 | 20 / 0 |
-| feed:Hugging Face | 正常 | 12-22 14:44 | 80 / 0 |
-| feed:OpenAI | 正常 | 12-22 14:44 | 80 / 1 |
-| feed:Simon Willison | 正常 | 12-22 14:44 | 10 / 2 |
-| hf:Lightricks | 正常 | 12-22 14:44 | 50 / 0 |
-| hf:MiniMaxAI | 正常 | 12-22 14:44 | 24 / 0 |
-| hf:Qwen | 正常 | 12-22 14:44 | 50 / 0 |
-| hf:Wan-AI | 正常 | 12-22 14:44 | 27 / 0 |
-| hf:black-forest-labs | 正常 | 12-22 14:44 | 44 / 0 |
-| hf:deepseek-ai | 正常 | 12-22 14:44 | 50 / 0 |
-| hf:google | 正常 | 12-22 14:44 | 50 / 0 |
-| hf:meta-llama | 正常 | 12-22 14:44 | 50 / 0 |
-| hf:mistralai | 正常 | 12-22 14:44 | 50 / 0 |
-| hf:moonshotai | 正常 | 12-22 14:44 | 20 / 0 |
-| hf:nvidia | 正常 | 12-22 14:44 | 50 / 0 |
-| hf:trending | 正常 | 12-22 14:44 | 100 / 2 |
-| hf:zai-org | 正常 | 12-22 14:44 | 50 / 0 |
-| org:MiniMax-AI | 正常 | 12-22 14:44 | 43 / 0 |
-| org:QwenLM | 正常 | 12-22 14:44 | 59 / 0 |
-| org:THUDM | 正常 | 12-22 14:44 | 97 / 0 |
-| org:anthropics | 正常 | 12-22 14:44 | 76 / 0 |
-| org:deepseek-ai | 正常 | 12-22 14:44 | 47 / 0 |
-| org:google-deepmind | 正常 | 12-22 14:44 | 100 / 0 |
-| org:huggingface | 正常 | 12-22 14:44 | 90 / 0 |
-| org:langchain-ai | 正常 | 12-22 14:44 | 80 / 2 |
-| org:mistralai | 正常 | 12-22 14:44 | 15 / 0 |
-| org:moonshotai | 正常 | 12-22 14:44 | 43 / 0 |
-| org:openai | 正常 | 12-22 14:44 | 97 / 0 |
-| release:Comfy-Org/ComfyUI | 正常 | 12-22 14:44 | 10 / 0 |
-| release:anthropics/claude-code | 正常 | 12-22 14:44 | 10 / 1 |
-| release:browser-use/browser-use | 正常 | 12-22 14:44 | 10 / 0 |
-| release:ggml-org/llama.cpp | 正常 | 12-22 14:44 | 10 / 10 |
-| release:huggingface/transformers | 正常 | 12-22 14:44 | 10 / 0 |
-| release:langchain-ai/langgraph | 正常 | 12-22 14:44 | 10 / 0 |
-| release:ollama/ollama | 正常 | 12-22 14:44 | 10 / 0 |
-| release:openai/codex | 正常 | 12-22 14:44 | 10 / 3 |
-| release:pydantic/pydantic-ai | 正常 | 12-22 14:44 | 10 / 0 |
+| discover:topic:ai-agents | 正常 | 12-22 15:35 | 100 / 0 |
+| discover:topic:artificial-intelligence | 正常 | 12-22 15:35 | 8 / 0 |
+| discover:topic:llm | 正常 | 12-22 15:35 | 100 / 0 |
+| feed:Google AI | 正常 | 12-22 15:35 | 20 / 0 |
+| feed:Hugging Face | 正常 | 12-22 15:35 | 80 / 0 |
+| feed:OpenAI | 正常 | 12-22 15:35 | 80 / 0 |
+| feed:Simon Willison | 正常 | 12-22 15:35 | 10 / 0 |
+| hf:Lightricks | 正常 | 12-22 15:35 | 50 / 0 |
+| hf:MiniMaxAI | 正常 | 12-22 15:35 | 24 / 0 |
+| hf:Qwen | 正常 | 12-22 15:35 | 50 / 0 |
+| hf:Wan-AI | 正常 | 12-22 15:35 | 27 / 0 |
+| hf:black-forest-labs | 正常 | 12-22 15:35 | 44 / 0 |
+| hf:deepseek-ai | 正常 | 12-22 15:35 | 50 / 0 |
+| hf:google | 正常 | 12-22 15:35 | 50 / 0 |
+| hf:meta-llama | 正常 | 12-22 15:35 | 50 / 0 |
+| hf:mistralai | 正常 | 12-22 15:35 | 50 / 0 |
+| hf:moonshotai | 正常 | 12-22 15:35 | 20 / 0 |
+| hf:nvidia | 正常 | 12-22 15:35 | 50 / 0 |
+| hf:trending | 正常 | 12-22 15:35 | 100 / 0 |
+| hf:zai-org | 正常 | 12-22 15:35 | 50 / 0 |
+| org:MiniMax-AI | 正常 | 12-22 15:35 | 43 / 0 |
+| org:QwenLM | 正常 | 12-22 15:35 | 59 / 0 |
+| org:THUDM | 正常 | 12-22 15:35 | 97 / 0 |
+| org:anthropics | 正常 | 12-22 15:35 | 76 / 0 |
+| org:deepseek-ai | 正常 | 12-22 15:35 | 47 / 0 |
+| org:google-deepmind | 正常 | 12-22 15:35 | 100 / 0 |
+| org:huggingface | 正常 | 12-22 15:35 | 90 / 0 |
+| org:langchain-ai | 正常 | 12-22 15:35 | 80 / 0 |
+| org:mistralai | 正常 | 12-22 15:35 | 15 / 0 |
+| org:moonshotai | 正常 | 12-22 15:35 | 43 / 0 |
+| org:openai | 正常 | 12-22 15:35 | 97 / 0 |
+| release:Comfy-Org/ComfyUI | 正常 | 12-22 15:35 | 10 / 0 |
+| release:anthropics/claude-code | 正常 | 12-22 15:35 | 10 / 0 |
+| release:browser-use/browser-use | 正常 | 12-22 15:35 | 10 / 0 |
+| release:ggml-org/llama.cpp | 正常 | 12-22 15:35 | 10 / 0 |
+| release:huggingface/transformers | 正常 | 12-22 15:35 | 10 / 0 |
+| release:langchain-ai/langgraph | 正常 | 12-22 15:35 | 10 / 0 |
+| release:ollama/ollama | 正常 | 12-22 15:35 | 10 / 0 |
+| release:openai/codex | 正常 | 12-22 15:35 | 10 / 1 |
+| release:pydantic/pydantic-ai | 正常 | 12-22 15:35 | 10 / 0 |
 
 数据仅来自公开发布、公开仓库和公开模型。没有接入私人网站、Search Console、广告账号或邮件地址。
