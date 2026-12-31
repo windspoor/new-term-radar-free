@@ -4,7 +4,7 @@
       "first_seen": "2026-12-31T07:58:46+00:00",
       "id": "release:ggml-org/llama.cpp:b13852",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": true,
       "published": "2026-12-31T06:52:26+00:00",
       "reason": "项目发布新版本（预发布）",
@@ -23,10 +23,10 @@
     },
     {
       "first_seen": "2026-12-30T11:53:50+00:00",
-      "growth_per_day": 3.5,
+      "growth_per_day": 16.3,
       "id": "gh:moonshotai/moonep-ppu",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": true,
       "published": "2026-12-30T08:35:45+00:00",
       "reason": "moonshotai 创建新仓库",
@@ -38,10 +38,34 @@
       "sources": [
         "org:moonshotai"
       ],
-      "stars": 3,
+      "stars": 4,
       "summary": "README 摘录：MoonEP balances expert-parallel computation in mixture-of-experts (MoE) models by replicating busy experts across PPUs. By default, each rank processes exactly `S × K` rows before padding, where `S` is the input token count per ra",
       "title": "MoonshotAI/MoonEP-PPU",
       "url": "https://github.com/MoonshotAI/MoonEP-PPU"
+    },
+    {
+      "first_seen": "2026-12-31T09:27:01+00:00",
+      "hot": true,
+      "hot_since": "2026-12-31T09:27:01+00:00",
+      "id": "hf:xingchen-agi/xing4.1 flash",
+      "kind": "model",
+      "last_seen": "2026-12-31T09:27:01+00:00",
+      "likes": 51,
+      "official": false,
+      "published": "2026-12-30T07:27:12+00:00",
+      "rank": 99,
+      "reason": "进入 HF 热门榜 #99",
+      "reasons": [
+        "进入 HF 热门榜 #99"
+      ],
+      "score": 50,
+      "source": "HF 热门榜",
+      "sources": [
+        "hf:trending"
+      ],
+      "summary": "文本生成模型，用于生成文字、续写或对话。",
+      "title": "Xing4.1 Flash",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
     },
     {
       "first_seen": "2026-12-31T07:58:46+00:00",
@@ -49,14 +73,15 @@
       "hot_since": "2026-12-31T07:58:46+00:00",
       "id": "hf:ryo19731101/futago 4 carbon",
       "kind": "model",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "likes": 55,
       "official": false,
       "published": "2026-12-29T16:32:49+00:00",
-      "rank": 92,
+      "rank": 93,
       "reason": "进入 HF 热门榜 #92",
       "reasons": [
-        "进入 HF 热门榜 #92"
+        "进入 HF 热门榜 #92",
+        "进入 HF 热门榜 #93"
       ],
       "score": 50,
       "source": "HF 热门榜",
@@ -73,17 +98,18 @@
       "hot_since": "2026-12-30T11:53:50+00:00",
       "id": "hf:atomicchat/magi 2 w3a8",
       "kind": "model",
-      "last_seen": "2026-12-31T07:58:46+00:00",
-      "likes": 102,
+      "last_seen": "2026-12-31T09:27:01+00:00",
+      "likes": 103,
       "official": false,
       "published": "2026-12-29T14:44:10+00:00",
-      "rank": 67,
+      "rank": 66,
       "reason": "进入 HF 热门榜 #100",
       "reasons": [
         "进入 HF 热门榜 #100",
         "进入 HF 热门榜 #80",
         "进入 HF 热门榜 #76",
-        "进入 HF 热门榜 #67"
+        "进入 HF 热门榜 #67",
+        "进入 HF 热门榜 #66"
       ],
       "score": 50,
       "source": "HF 热门榜",
@@ -100,8 +126,8 @@
       "hot_since": "2026-12-30T11:53:50+00:00",
       "id": "hf:speridlabs/mundus dev",
       "kind": "model",
-      "last_seen": "2026-12-31T07:58:46+00:00",
-      "likes": 137,
+      "last_seen": "2026-12-31T09:27:01+00:00",
+      "likes": 138,
       "official": false,
       "published": "2026-12-28T19:02:47+00:00",
       "rank": 49,
@@ -127,15 +153,16 @@
       "hot_since": "2026-12-31T01:02:55+00:00",
       "id": "hf:inclusionai/uni merge qwen4 general 10in1",
       "kind": "model",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "likes": 67,
       "official": false,
       "published": "2026-12-27T01:32:28+00:00",
-      "rank": 86,
+      "rank": 84,
       "reason": "进入 HF 热门榜 #92",
       "reasons": [
         "进入 HF 热门榜 #92",
-        "进入 HF 热门榜 #86"
+        "进入 HF 热门榜 #86",
+        "进入 HF 热门榜 #84"
       ],
       "score": 50,
       "source": "HF 热门榜",
@@ -152,14 +179,15 @@
       "hot_since": "2026-12-31T07:58:46+00:00",
       "id": "hf:ai-forever/kandinsky3d geo",
       "kind": "model",
-      "last_seen": "2026-12-31T07:58:46+00:00",
-      "likes": 51,
+      "last_seen": "2026-12-31T09:27:01+00:00",
+      "likes": 52,
       "official": false,
       "published": "2026-12-25T13:53:45+00:00",
-      "rank": 94,
+      "rank": 92,
       "reason": "进入 HF 热门榜 #94",
       "reasons": [
-        "进入 HF 热门榜 #94"
+        "进入 HF 热门榜 #94",
+        "进入 HF 热门榜 #92"
       ],
       "score": 50,
       "source": "HF 热门榜",
@@ -176,16 +204,17 @@
       "hot_since": "2026-12-30T19:32:35+00:00",
       "id": "hf:yimu-vidgen/yimu v1",
       "kind": "model",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "likes": 68,
       "official": false,
       "published": "2026-12-18T08:17:20+00:00",
-      "rank": 83,
+      "rank": 81,
       "reason": "进入 HF 热门榜 #91",
       "reasons": [
         "进入 HF 热门榜 #91",
         "进入 HF 热门榜 #87",
-        "进入 HF 热门榜 #83"
+        "进入 HF 热门榜 #83",
+        "进入 HF 热门榜 #81"
       ],
       "score": 50,
       "source": "HF 热门榜",
@@ -197,12 +226,36 @@
       "url": "https://huggingface.co/YiMu-VidGen/YiMu-v1"
     },
     {
+      "first_seen": "2026-12-31T07:58:46+00:00",
+      "growth_per_day": 179.5,
+      "hot_since": "2026-12-31T09:27:01+00:00",
+      "id": "gh:unicodef1wn/aiskilltree",
+      "kind": "tool",
+      "last_seen": "2026-12-31T09:27:01+00:00",
+      "official": false,
+      "published": "2026-12-30T19:40:55+00:00",
+      "reason": "新 AI 项目达到观察门槛",
+      "reasons": [
+        "新 AI 项目达到观察门槛"
+      ],
+      "score": 45,
+      "source": "GitHub 新项目",
+      "sources": [
+        "discover:topic:artificial-intelligence",
+        "discover:topic:llm"
+      ],
+      "stars": 32,
+      "summary": "AI learning roadmap with nearly 50,000 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+      "title": "unicodef1wn/aiskilltree",
+      "url": "https://github.com/unicodef1wn/aiskilltree"
+    },
+    {
       "first_seen": "2026-12-30T19:32:35+00:00",
-      "growth_per_day": 3071.4,
+      "growth_per_day": 2741.3,
       "hot_since": "2026-12-30T19:32:35+00:00",
       "id": "gh:deadinternetstudios/wet-pixels",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-30T17:21:59+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -214,18 +267,18 @@
       "sources": [
         "discover:topic:ai-agents"
       ],
-      "stars": 2831,
+      "stars": 2999,
       "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "title": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels"
     },
     {
       "first_seen": "2026-12-30T19:32:35+00:00",
-      "growth_per_day": 966.1,
+      "growth_per_day": 930.1,
       "hot_since": "2026-12-30T19:32:35+00:00",
       "id": "gh:xraymemory/shrooms.md",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-30T15:46:02+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -237,18 +290,18 @@
       "sources": [
         "discover:topic:ai-agents"
       ],
-      "stars": 726,
+      "stars": 783,
       "summary": "LOG IN, TURN ON, FREAK OUT",
       "title": "xraymemory/shrooms.md",
       "url": "https://github.com/xraymemory/shrooms.md"
     },
     {
       "first_seen": "2026-12-31T01:02:55+00:00",
-      "growth_per_day": 20.8,
+      "growth_per_day": 32.6,
       "hot_since": "2026-12-31T01:02:55+00:00",
       "id": "gh:ataraxy-labs/bloodykernel",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-29T10:38:30+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -260,18 +313,18 @@
       "sources": [
         "discover:topic:ai-agents"
       ],
-      "stars": 76,
+      "stars": 78,
       "summary": "A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood",
       "title": "Ataraxy-Labs/bloodykernel",
       "url": "https://github.com/Ataraxy-Labs/bloodykernel"
     },
     {
       "first_seen": "2026-12-27T23:55:16+00:00",
-      "growth_per_day": 51.9,
+      "growth_per_day": 0.0,
       "hot_since": "2026-12-31T07:58:46+00:00",
       "id": "gh:rubric2013/feweroc",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-24T03:47:37+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -290,11 +343,11 @@
     },
     {
       "first_seen": "2026-12-30T11:53:50+00:00",
-      "growth_per_day": 13.9,
+      "growth_per_day": 0.0,
       "hot_since": "2026-12-30T19:32:35+00:00",
       "id": "gh:nagisanzenin/nagi-quant",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-23T17:29:56+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -313,11 +366,11 @@
     },
     {
       "first_seen": "2026-12-30T02:41:57+00:00",
-      "growth_per_day": 27.7,
+      "growth_per_day": 16.3,
       "hot_since": "2026-12-30T11:53:50+00:00",
       "id": "gh:ashlrai/spool",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-21T05:50:12+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -330,18 +383,18 @@
         "discover:topic:llm",
         "discover:topic:ai-agents"
       ],
-      "stars": 108,
+      "stars": 109,
       "summary": "Open-source software factory. Unify Claude Code, Codex, Gemini, Grok, Devin, Copilot, subscriptions and local/cloud compute to ship verified engineering outcomes faster.",
       "title": "ashlrai/spool",
       "url": "https://github.com/ashlrai/spool"
     },
     {
       "first_seen": "2026-12-30T19:32:35+00:00",
-      "growth_per_day": 45.0,
+      "growth_per_day": 32.6,
       "hot_since": "2026-12-31T01:02:55+00:00",
       "id": "gh:tencent/admuse",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-18T03:23:29+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -353,38 +406,17 @@
       "sources": [
         "discover:topic:ai-agents"
       ],
-      "stars": 98,
+      "stars": 100,
       "summary": "Prompt in. Ad out. Make high-performing ad with your agent.",
       "title": "Tencent/Admuse",
       "url": "https://github.com/Tencent/Admuse"
     },
     {
       "first_seen": "2026-12-31T07:58:46+00:00",
-      "id": "gh:unicodef1wn/aiskilltree",
-      "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
-      "official": false,
-      "published": "2026-12-30T19:40:55+00:00",
-      "reason": "新 AI 项目达到观察门槛",
-      "reasons": [
-        "新 AI 项目达到观察门槛"
-      ],
-      "score": 35,
-      "source": "GitHub 新项目",
-      "sources": [
-        "discover:topic:artificial-intelligence",
-        "discover:topic:llm"
-      ],
-      "stars": 21,
-      "summary": "AI learning roadmap with nearly 50,000 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
-      "title": "unicodef1wn/aiskilltree",
-      "url": "https://github.com/unicodef1wn/aiskilltree"
-    },
-    {
-      "first_seen": "2026-12-31T07:58:46+00:00",
+      "growth_per_day": 0.0,
       "id": "gh:jacksonjp0311-gif/phase-attn",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-29T18:21:56+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -403,10 +435,10 @@
     },
     {
       "first_seen": "2026-12-30T11:53:50+00:00",
-      "growth_per_day": 10.4,
+      "growth_per_day": 0.0,
       "id": "gh:zacko2o/xyzcode",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-26T12:49:31+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -425,10 +457,10 @@
     },
     {
       "first_seen": "2026-12-31T01:02:55+00:00",
-      "growth_per_day": 13.9,
+      "growth_per_day": 16.3,
       "id": "gh:agentexams/rsibench",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-25T10:52:05+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -440,17 +472,17 @@
       "sources": [
         "discover:topic:ai-agents"
       ],
-      "stars": 119,
+      "stars": 120,
       "summary": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "title": "AgentExams/RSIBench",
       "url": "https://github.com/AgentExams/RSIBench"
     },
     {
       "first_seen": "2026-12-31T01:02:55+00:00",
-      "growth_per_day": 38.1,
+      "growth_per_day": 65.3,
       "id": "gh:uviapp/uvi",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-24T21:09:57+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -462,7 +494,7 @@
       "sources": [
         "discover:topic:llm"
       ],
-      "stars": 31,
+      "stars": 35,
       "summary": "Open-source, your own AI companion living on your desktop. Inspired by Mate Engine’s interactive physics and Grok Ani’s expressive gestures. Voice chat, long-term memory, custom VRM avatars, AI tools & MCP. Bring your own models. macOS / Wi",
       "title": "uviapp/uvi",
       "url": "https://github.com/uviapp/uvi"
@@ -511,10 +543,32 @@
       "url": "https://github.com/luqni/akal-starter"
     },
     {
+      "first_seen": "2026-12-31T09:27:01+00:00",
+      "id": "gh:arshiaxbt/wireseal",
+      "kind": "tool",
+      "last_seen": "2026-12-31T09:27:01+00:00",
+      "official": false,
+      "published": "2026-12-21T22:44:07+00:00",
+      "reason": "新 AI 项目达到观察门槛",
+      "reasons": [
+        "新 AI 项目达到观察门槛"
+      ],
+      "score": 35,
+      "source": "GitHub 新项目",
+      "sources": [
+        "discover:topic:llm"
+      ],
+      "stars": 22,
+      "summary": "Open-source AI API gateway routing zero-card free providers behind OpenAI, Anthropic, and MCP endpoints with Ed25519 receipts, C2SP Merkle logs, :redact/:online/:cache, and 0% BYOK markup.",
+      "title": "arshiaxbt/wireseal",
+      "url": "https://github.com/arshiaxbt/wireseal"
+    },
+    {
       "first_seen": "2026-12-31T07:58:46+00:00",
+      "growth_per_day": 0.0,
       "id": "gh:fakersno/perihelion",
       "kind": "tool",
-      "last_seen": "2026-12-31T07:58:46+00:00",
+      "last_seen": "2026-12-31T09:27:01+00:00",
       "official": false,
       "published": "2026-12-20T10:10:03+00:00",
       "reason": "新 AI 项目达到观察门槛",
@@ -554,292 +608,292 @@
       "url": "https://github.com/kongxiaoan/kdev"
     }
   ],
-  "generated_at": "2026-12-31T07:58:46+00:00",
-  "last_success": "2026-12-31T07:58:46+00:00",
+  "generated_at": "2026-12-31T09:27:01+00:00",
+  "last_success": "2026-12-31T09:27:01+00:00",
   "paid_api_calls": 0,
-  "shown": 24,
+  "shown": 26,
   "sources": {
     "discover:topic:ai-agents": {
       "bootstrap": false,
       "checked": 100,
-      "last_success": "2026-12-31T07:58:46+00:00",
-      "new": 1,
+      "last_success": "2026-12-31T09:27:01+00:00",
+      "new": 0,
       "status": "ok"
     },
     "discover:topic:artificial-intelligence": {
       "bootstrap": false,
       "checked": 7,
-      "last_success": "2026-12-31T07:58:46+00:00",
-      "new": 1,
+      "last_success": "2026-12-31T09:27:01+00:00",
+      "new": 0,
       "status": "ok"
     },
     "discover:topic:llm": {
       "bootstrap": false,
       "checked": 100,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 1,
       "status": "ok"
     },
     "feed:Google AI": {
       "bootstrap": false,
       "checked": 20,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "feed:Hugging Face": {
       "bootstrap": false,
       "checked": 80,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "feed:OpenAI": {
       "bootstrap": false,
       "checked": 80,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "feed:Simon Willison": {
       "bootstrap": false,
       "checked": 10,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:Lightricks": {
       "bootstrap": false,
       "checked": 50,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:MiniMaxAI": {
       "bootstrap": false,
       "checked": 24,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:Qwen": {
       "bootstrap": false,
       "checked": 50,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:Wan-AI": {
       "bootstrap": false,
       "checked": 27,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:black-forest-labs": {
       "bootstrap": false,
       "checked": 44,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:deepseek-ai": {
       "bootstrap": false,
       "checked": 50,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:google": {
       "bootstrap": false,
       "checked": 50,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:meta-llama": {
       "bootstrap": false,
       "checked": 50,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:mistralai": {
       "bootstrap": false,
       "checked": 50,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:moonshotai": {
       "bootstrap": false,
       "checked": 20,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:nvidia": {
       "bootstrap": false,
       "checked": 50,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "hf:trending": {
       "bootstrap": false,
       "checked": 100,
-      "last_success": "2026-12-31T07:58:46+00:00",
-      "new": 2,
+      "last_success": "2026-12-31T09:27:01+00:00",
+      "new": 1,
       "status": "ok"
     },
     "hf:zai-org": {
       "bootstrap": false,
       "checked": 50,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "org:MiniMax-AI": {
       "bootstrap": false,
       "checked": 43,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "org:QwenLM": {
       "bootstrap": false,
       "checked": 59,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "org:THUDM": {
       "bootstrap": false,
       "checked": 97,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "org:anthropics": {
       "bootstrap": false,
       "checked": 77,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "org:deepseek-ai": {
       "bootstrap": false,
       "checked": 47,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "org:google-deepmind": {
       "bootstrap": false,
       "checked": 100,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "org:huggingface": {
       "bootstrap": false,
       "checked": 91,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "org:langchain-ai": {
       "bootstrap": false,
       "checked": 80,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "org:mistralai": {
       "bootstrap": false,
       "checked": 15,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "org:moonshotai": {
       "bootstrap": false,
       "checked": 44,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "org:openai": {
       "bootstrap": false,
       "checked": 97,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "release:Comfy-Org/ComfyUI": {
       "bootstrap": false,
       "checked": 10,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "release:anthropics/claude-code": {
       "bootstrap": false,
       "checked": 10,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "release:browser-use/browser-use": {
       "bootstrap": false,
       "checked": 10,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "release:ggml-org/llama.cpp": {
       "bootstrap": false,
       "checked": 10,
-      "last_success": "2026-12-31T07:58:46+00:00",
-      "new": 8,
+      "last_success": "2026-12-31T09:27:01+00:00",
+      "new": 0,
       "status": "ok"
     },
     "release:huggingface/transformers": {
       "bootstrap": false,
       "checked": 10,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "release:langchain-ai/langgraph": {
       "bootstrap": false,
       "checked": 10,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "release:ollama/ollama": {
       "bootstrap": false,
       "checked": 10,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "release:openai/codex": {
       "bootstrap": false,
       "checked": 10,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     },
     "release:pydantic/pydantic-ai": {
       "bootstrap": false,
       "checked": 10,
-      "last_success": "2026-12-31T07:58:46+00:00",
+      "last_success": "2026-12-31T09:27:01+00:00",
       "new": 0,
       "status": "ok"
     }
   },
   "timezone": "Asia/Shanghai",
-  "total": 24
+  "total": 26
 }
